@@ -1,0 +1,301 @@
+order_id,order_date,customer_id,customer_name,product_name,category,quantity,unit_price,total_amount
+1,2026-12-09,16,Customer 16,Mobile Phone,Electronics,1,18000,18000
+2,2026-11-24,58,Customer 58,Headphones,Electronics,1,2500,2500
+3,2026-07-02,2,Customer 2,Mobile Phone,Electronics,5,18000,90000
+4,2026-09-20,2,Customer 2,Office Chair,Furniture,2,8500,17000
+5,2026-07-08,29,Customer 29,Office Chair,Furniture,5,8500,42500
+6,2026-03-23,28,Customer 28,Desk,Furniture,1,12000,12000
+7,2026-04-25,22,Customer 22,Desk,Furniture,2,12000,24000
+8,2026-02-12,55,Customer 55,Mobile Phone,Electronics,4,18000,72000
+9,2026-12-15,35,Customer 35,Desk,Furniture,1,12000,12000
+10,2026-09-10,54,Customer 54,Pen Pack,Stationery,1,250,250
+11,2026-04-23,5,Customer 5,Notebook,Stationery,5,120,600
+12,2026-02-28,15,Customer 15,Office Chair,Furniture,3,8500,25500
+13,2026-08-21,54,Customer 54,Pen Pack,Stationery,3,250,750
+14,2026-06-07,43,Customer 43,Headphones,Electronics,3,2500,7500
+15,2026-11-06,35,Customer 35,Mobile Phone,Electronics,5,18000,90000
+16,2026-07-09,60,Customer 60,Headphones,Electronics,4,2500,10000
+17,2026-01-08,53,Customer 53,Office Chair,Furniture,3,8500,25500
+18,2026-05-03,14,Customer 14,Notebook,Stationery,4,120,480
+19,2026-11-16,26,Customer 26,Notebook,Stationery,2,120,240
+20,2026-03-08,48,Customer 48,Headphones,Electronics,3,2500,7500
+21,2026-07-19,26,Customer 26,Desk,Furniture,5,12000,60000
+22,2026-09-16,6,Customer 6,Office Chair,Furniture,2,8500,17000
+23,2026-11-06,51,Customer 51,Mobile Phone,Electronics,2,18000,36000
+24,2026-07-20,30,Customer 30,Mobile Phone,Electronics,4,18000,72000
+25,2026-01-22,47,Customer 47,Desk,Furniture,5,12000,60000
+26,2026-02-10,28,Customer 28,Desk,Furniture,3,12000,36000
+27,2026-12-24,17,Customer 17,Water Bottle,Home,1,499,499
+28,2026-02-28,41,Customer 41,Headphones,Electronics,5,2500,12500
+29,2026-06-25,11,Customer 11,Office Chair,Furniture,2,8500,17000
+30,2026-06-16,2,Customer 2,Laptop,Electronics,5,55000,275000
+31,2026-04-02,16,Customer 16,Notebook,Stationery,3,120,360
+32,2026-12-16,53,Customer 53,Mobile Phone,Electronics,1,18000,18000
+33,2026-11-16,36,Customer 36,Headphones,Electronics,2,2500,5000
+34,2026-10-14,14,Customer 14,Desk,Furniture,5,12000,60000
+35,2026-07-22,42,Customer 42,Office Chair,Furniture,3,8500,25500
+36,2026-08-04,16,Customer 16,Water Bottle,Home,5,499,2495
+37,2026-01-19,36,Customer 36,Mobile Phone,Electronics,3,18000,54000
+38,2026-02-23,41,Customer 41,Office Chair,Furniture,1,8500,8500
+39,2026-01-28,22,Customer 22,Office Chair,Furniture,1,8500,8500
+40,2026-11-16,14,Customer 14,Office Chair,Furniture,3,8500,25500
+41,2026-10-16,16,Customer 16,Headphones,Electronics,5,2500,12500
+42,2026-02-04,43,Customer 43,Pen Pack,Stationery,2,250,500
+43,2026-07-15,56,Customer 56,Notebook,Stationery,4,120,480
+44,2026-07-24,22,Customer 22,Mobile Phone,Electronics,1,18000,18000
+45,2026-04-18,29,Customer 29,Office Chair,Furniture,2,8500,17000
+46,2026-05-15,16,Customer 16,Pen Pack,Stationery,2,250,500
+47,2026-02-02,42,Customer 42,Water Bottle,Home,5,499,2495
+48,2026-04-06,27,Customer 27,Laptop,Electronics,1,55000,55000
+49,2026-07-02,11,Customer 11,Water Bottle,Home,2,499,998
+50,2026-05-26,51,Customer 51,Laptop,Electronics,4,55000,220000
+51,2026-12-24,51,Customer 51,Desk,Furniture,4,12000,48000
+52,2026-04-10,14,Customer 14,Water Bottle,Home,2,499,998
+53,2026-01-02,38,Customer 38,Laptop,Electronics,3,55000,165000
+54,2026-09-03,55,Customer 55,Headphones,Electronics,1,2500,2500
+55,2026-02-22,56,Customer 56,Mobile Phone,Electronics,5,18000,90000
+56,2026-10-08,38,Customer 38,Pen Pack,Stationery,1,250,250
+57,2026-02-14,43,Customer 43,Laptop,Electronics,5,55000,275000
+58,2026-04-22,46,Customer 46,Notebook,Stationery,3,120,360
+59,2026-07-05,43,Customer 43,Office Chair,Furniture,3,8500,25500
+60,2026-02-01,30,Customer 30,Water Bottle,Home,3,499,1497
+61,2026-09-07,33,Customer 33,Mobile Phone,Electronics,1,18000,18000
+62,2026-02-08,24,Customer 24,Headphones,Electronics,3,2500,7500
+63,2026-09-23,20,Customer 20,Headphones,Electronics,4,2500,10000
+64,2026-05-22,7,Customer 7,Laptop,Electronics,5,55000,275000
+65,2026-02-24,36,Customer 36,Desk,Furniture,1,12000,12000
+66,2026-10-07,46,Customer 46,Desk,Furniture,3,12000,36000
+67,2026-09-16,17,Customer 17,Office Chair,Furniture,3,8500,25500
+68,2026-05-02,1,Customer 1,Mobile Phone,Electronics,4,18000,72000
+69,2026-03-24,29,Customer 29,Headphones,Electronics,3,2500,7500
+70,2026-01-04,5,Customer 5,Pen Pack,Stationery,5,250,1250
+71,2026-10-18,10,Customer 10,Laptop,Electronics,3,55000,165000
+72,2026-05-12,58,Customer 58,Headphones,Electronics,1,2500,2500
+73,2026-11-08,43,Customer 43,Notebook,Stationery,2,120,240
+74,2026-07-20,48,Customer 48,Notebook,Stationery,5,120,600
+75,2026-03-14,2,Customer 2,Office Chair,Furniture,2,8500,17000
+76,2026-11-28,48,Customer 48,Notebook,Stationery,4,120,480
+77,2026-12-04,25,Customer 25,Desk,Furniture,2,12000,24000
+78,2026-04-27,59,Customer 59,Water Bottle,Home,2,499,998
+79,2026-04-08,2,Customer 2,Notebook,Stationery,3,120,360
+80,2026-05-28,5,Customer 5,Pen Pack,Stationery,3,250,750
+81,2026-07-22,54,Customer 54,Notebook,Stationery,5,120,600
+82,2026-02-09,12,Customer 12,Notebook,Stationery,1,120,120
+83,2026-02-20,28,Customer 28,Desk,Furniture,1,12000,12000
+84,2026-10-17,8,Customer 8,Notebook,Stationery,4,120,480
+85,2026-01-23,28,Customer 28,Office Chair,Furniture,3,8500,25500
+86,2026-07-03,43,Customer 43,Office Chair,Furniture,3,8500,25500
+87,2026-12-10,33,Customer 33,Notebook,Stationery,1,120,120
+88,2026-07-23,19,Customer 19,Pen Pack,Stationery,3,250,750
+89,2026-07-22,25,Customer 25,Headphones,Electronics,2,2500,5000
+90,2026-09-27,1,Customer 1,Desk,Furniture,4,12000,48000
+91,2026-07-26,38,Customer 38,Desk,Furniture,2,12000,24000
+92,2026-08-15,44,Customer 44,Notebook,Stationery,4,120,480
+93,2026-11-03,19,Customer 19,Water Bottle,Home,2,499,998
+94,2026-04-22,20,Customer 20,Notebook,Stationery,1,120,120
+95,2026-01-02,16,Customer 16,Office Chair,Furniture,2,8500,17000
+96,2026-07-21,37,Customer 37,Mobile Phone,Electronics,4,18000,72000
+97,2026-07-08,10,Customer 10,Pen Pack,Stationery,4,250,1000
+98,2026-04-06,52,Customer 52,Mobile Phone,Electronics,4,18000,72000
+99,2026-09-08,59,Customer 59,Water Bottle,Home,1,499,499
+100,2026-08-22,34,Customer 34,Water Bottle,Home,2,499,998
+101,2026-10-27,47,Customer 47,Notebook,Stationery,4,120,480
+102,2026-08-06,48,Customer 48,Pen Pack,Stationery,5,250,1250
+103,2026-04-27,41,Customer 41,Water Bottle,Home,3,499,1497
+104,2026-05-15,5,Customer 5,Water Bottle,Home,2,499,998
+105,2026-06-11,58,Customer 58,Office Chair,Furniture,3,8500,25500
+106,2026-03-08,25,Customer 25,Mobile Phone,Electronics,2,18000,36000
+107,2026-07-14,22,Customer 22,Office Chair,Furniture,1,8500,8500
+108,2026-01-07,54,Customer 54,Water Bottle,Home,4,499,1996
+109,2026-12-01,55,Customer 55,Pen Pack,Stationery,5,250,1250
+110,2026-01-12,20,Customer 20,Pen Pack,Stationery,4,250,1000
+111,2026-12-24,35,Customer 35,Pen Pack,Stationery,5,250,1250
+112,2026-04-09,28,Customer 28,Office Chair,Furniture,4,8500,34000
+113,2026-06-22,44,Customer 44,Laptop,Electronics,4,55000,220000
+114,2026-03-20,35,Customer 35,Headphones,Electronics,4,2500,10000
+115,2026-10-22,2,Customer 2,Pen Pack,Stationery,5,250,1250
+116,2026-08-06,4,Customer 4,Pen Pack,Stationery,2,250,500
+117,2026-04-15,21,Customer 21,Pen Pack,Stationery,3,250,750
+118,2026-07-09,54,Customer 54,Pen Pack,Stationery,3,250,750
+119,2026-12-18,4,Customer 4,Water Bottle,Home,1,499,499
+120,2026-11-02,49,Customer 49,Office Chair,Furniture,1,8500,8500
+121,2026-01-20,10,Customer 10,Office Chair,Furniture,2,8500,17000
+122,2026-11-04,37,Customer 37,Headphones,Electronics,4,2500,10000
+123,2026-06-06,39,Customer 39,Water Bottle,Home,3,499,1497
+124,2026-05-04,38,Customer 38,Mobile Phone,Electronics,2,18000,36000
+125,2026-11-13,26,Customer 26,Desk,Furniture,5,12000,60000
+126,2026-12-27,41,Customer 41,Mobile Phone,Electronics,5,18000,90000
+127,2026-11-20,52,Customer 52,Mobile Phone,Electronics,3,18000,54000
+128,2026-09-14,43,Customer 43,Laptop,Electronics,3,55000,165000
+129,2026-11-11,1,Customer 1,Mobile Phone,Electronics,5,18000,90000
+130,2026-07-12,41,Customer 41,Water Bottle,Home,1,499,499
+131,2026-03-24,34,Customer 34,Headphones,Electronics,4,2500,10000
+132,2026-07-27,47,Customer 47,Water Bottle,Home,4,499,1996
+133,2026-04-27,60,Customer 60,Desk,Furniture,3,12000,36000
+134,2026-04-25,30,Customer 30,Desk,Furniture,4,12000,48000
+135,2026-01-16,55,Customer 55,Pen Pack,Stationery,3,250,750
+136,2026-04-12,52,Customer 52,Headphones,Electronics,4,2500,10000
+137,2026-10-23,57,Customer 57,Notebook,Stationery,3,120,360
+138,2026-04-03,16,Customer 16,Laptop,Electronics,5,55000,275000
+139,2026-04-23,31,Customer 31,Water Bottle,Home,5,499,2495
+140,2026-02-10,15,Customer 15,Water Bottle,Home,1,499,499
+141,2026-11-19,24,Customer 24,Office Chair,Furniture,3,8500,25500
+142,2026-12-18,22,Customer 22,Notebook,Stationery,4,120,480
+143,2026-05-09,15,Customer 15,Water Bottle,Home,3,499,1497
+144,2026-02-24,35,Customer 35,Office Chair,Furniture,3,8500,25500
+145,2026-12-16,18,Customer 18,Office Chair,Furniture,2,8500,17000
+146,2026-04-10,15,Customer 15,Desk,Furniture,1,12000,12000
+147,2026-01-23,35,Customer 35,Headphones,Electronics,3,2500,7500
+148,2026-01-18,19,Customer 19,Desk,Furniture,1,12000,12000
+149,2026-01-19,19,Customer 19,Water Bottle,Home,1,499,499
+150,2026-06-06,4,Customer 4,Water Bottle,Home,4,499,1996
+151,2026-02-13,32,Customer 32,Water Bottle,Home,1,499,499
+152,2026-03-26,37,Customer 37,Laptop,Electronics,2,55000,110000
+153,2026-02-18,49,Customer 49,Mobile Phone,Electronics,2,18000,36000
+154,2026-07-15,59,Customer 59,Office Chair,Furniture,5,8500,42500
+155,2026-07-10,37,Customer 37,Desk,Furniture,5,12000,60000
+156,2026-12-04,49,Customer 49,Laptop,Electronics,5,55000,275000
+157,2026-11-03,11,Customer 11,Office Chair,Furniture,3,8500,25500
+158,2026-02-06,1,Customer 1,Headphones,Electronics,5,2500,12500
+159,2026-08-10,3,Customer 3,Water Bottle,Home,5,499,2495
+160,2026-12-28,30,Customer 30,Desk,Furniture,3,12000,36000
+161,2026-11-19,43,Customer 43,Office Chair,Furniture,3,8500,25500
+162,2026-09-08,42,Customer 42,Pen Pack,Stationery,1,250,250
+163,2026-02-02,11,Customer 11,Desk,Furniture,2,12000,24000
+164,2026-02-15,45,Customer 45,Desk,Furniture,4,12000,48000
+165,2026-09-18,32,Customer 32,Pen Pack,Stationery,3,250,750
+166,2026-01-14,48,Customer 48,Mobile Phone,Electronics,5,18000,90000
+167,2026-02-08,44,Customer 44,Desk,Furniture,1,12000,12000
+168,2026-10-02,49,Customer 49,Laptop,Electronics,3,55000,165000
+169,2026-11-15,59,Customer 59,Water Bottle,Home,5,499,2495
+170,2026-07-21,53,Customer 53,Headphones,Electronics,5,2500,12500
+171,2026-06-14,22,Customer 22,Mobile Phone,Electronics,4,18000,72000
+172,2026-06-14,45,Customer 45,Mobile Phone,Electronics,2,18000,36000
+173,2026-09-02,30,Customer 30,Desk,Furniture,4,12000,48000
+174,2026-06-04,50,Customer 50,Notebook,Stationery,3,120,360
+175,2026-08-14,4,Customer 4,Laptop,Electronics,5,55000,275000
+176,2026-08-21,29,Customer 29,Notebook,Stationery,5,120,600
+177,2026-09-05,60,Customer 60,Office Chair,Furniture,3,8500,25500
+178,2026-02-01,41,Customer 41,Water Bottle,Home,4,499,1996
+179,2026-05-18,1,Customer 1,Office Chair,Furniture,2,8500,17000
+180,2026-04-27,59,Customer 59,Pen Pack,Stationery,1,250,250
+181,2026-11-27,10,Customer 10,Water Bottle,Home,1,499,499
+182,2026-12-09,27,Customer 27,Desk,Furniture,5,12000,60000
+183,2026-08-18,10,Customer 10,Water Bottle,Home,2,499,998
+184,2026-09-24,57,Customer 57,Office Chair,Furniture,5,8500,42500
+185,2026-07-11,60,Customer 60,Mobile Phone,Electronics,3,18000,54000
+186,2026-05-24,20,Customer 20,Desk,Furniture,1,12000,12000
+187,2026-08-18,31,Customer 31,Water Bottle,Home,2,499,998
+188,2026-09-13,30,Customer 30,Notebook,Stationery,5,120,600
+189,2026-10-13,15,Customer 15,Office Chair,Furniture,2,8500,17000
+190,2026-12-16,46,Customer 46,Laptop,Electronics,3,55000,165000
+191,2026-08-02,9,Customer 9,Pen Pack,Stationery,2,250,500
+192,2026-08-04,34,Customer 34,Notebook,Stationery,1,120,120
+193,2026-07-28,42,Customer 42,Laptop,Electronics,2,55000,110000
+194,2026-05-11,40,Customer 40,Mobile Phone,Electronics,4,18000,72000
+195,2026-11-28,35,Customer 35,Mobile Phone,Electronics,3,18000,54000
+196,2026-09-02,40,Customer 40,Notebook,Stationery,4,120,480
+197,2026-04-24,6,Customer 6,Office Chair,Furniture,3,8500,25500
+198,2026-08-06,45,Customer 45,Mobile Phone,Electronics,1,18000,18000
+199,2026-06-26,4,Customer 4,Laptop,Electronics,1,55000,55000
+200,2026-07-05,16,Customer 16,Notebook,Stationery,3,120,360
+201,2026-11-26,12,Customer 12,Pen Pack,Stationery,5,250,1250
+202,2026-10-28,25,Customer 25,Headphones,Electronics,1,2500,2500
+203,2026-10-05,15,Customer 15,Office Chair,Furniture,4,8500,34000
+204,2026-05-22,1,Customer 1,Desk,Furniture,4,12000,48000
+205,2026-03-03,29,Customer 29,Desk,Furniture,5,12000,60000
+206,2026-12-09,30,Customer 30,Desk,Furniture,4,12000,48000
+207,2026-08-04,16,Customer 16,Office Chair,Furniture,4,8500,34000
+208,2026-05-23,19,Customer 19,Notebook,Stationery,5,120,600
+209,2026-01-19,56,Customer 56,Pen Pack,Stationery,3,250,750
+210,2026-04-20,52,Customer 52,Water Bottle,Home,3,499,1497
+211,2026-10-09,44,Customer 44,Office Chair,Furniture,2,8500,17000
+212,2026-05-26,29,Customer 29,Mobile Phone,Electronics,1,18000,18000
+213,2026-02-10,21,Customer 21,Notebook,Stationery,2,120,240
+214,2026-03-26,35,Customer 35,Headphones,Electronics,2,2500,5000
+215,2026-05-27,31,Customer 31,Desk,Furniture,2,12000,24000
+216,2026-08-03,10,Customer 10,Notebook,Stationery,1,120,120
+217,2026-06-03,51,Customer 51,Pen Pack,Stationery,5,250,1250
+218,2026-09-04,30,Customer 30,Laptop,Electronics,3,55000,165000
+219,2026-07-27,41,Customer 41,Desk,Furniture,5,12000,60000
+220,2026-08-01,40,Customer 40,Mobile Phone,Electronics,2,18000,36000
+221,2026-04-21,5,Customer 5,Notebook,Stationery,5,120,600
+222,2026-02-05,3,Customer 3,Desk,Furniture,4,12000,48000
+223,2026-02-04,16,Customer 16,Desk,Furniture,4,12000,48000
+224,2026-08-12,43,Customer 43,Headphones,Electronics,4,2500,10000
+225,2026-12-24,10,Customer 10,Pen Pack,Stationery,5,250,1250
+226,2026-10-14,18,Customer 18,Mobile Phone,Electronics,4,18000,72000
+227,2026-08-15,16,Customer 16,Notebook,Stationery,2,120,240
+228,2026-09-21,23,Customer 23,Mobile Phone,Electronics,3,18000,54000
+229,2026-04-04,55,Customer 55,Pen Pack,Stationery,3,250,750
+230,2026-11-21,39,Customer 39,Mobile Phone,Electronics,2,18000,36000
+231,2026-04-05,51,Customer 51,Laptop,Electronics,3,55000,165000
+232,2026-09-07,38,Customer 38,Office Chair,Furniture,1,8500,8500
+233,2026-03-26,58,Customer 58,Office Chair,Furniture,3,8500,25500
+234,2026-03-05,35,Customer 35,Laptop,Electronics,3,55000,165000
+235,2026-11-28,2,Customer 2,Headphones,Electronics,1,2500,2500
+236,2026-04-19,21,Customer 21,Laptop,Electronics,3,55000,165000
+237,2026-01-05,48,Customer 48,Headphones,Electronics,3,2500,7500
+238,2026-08-15,50,Customer 50,Mobile Phone,Electronics,1,18000,18000
+239,2026-09-08,40,Customer 40,Mobile Phone,Electronics,4,18000,72000
+240,2026-11-01,4,Customer 4,Desk,Furniture,4,12000,48000
+241,2026-11-04,32,Customer 32,Pen Pack,Stationery,4,250,1000
+242,2026-06-20,10,Customer 10,Mobile Phone,Electronics,1,18000,18000
+243,2026-10-21,38,Customer 38,Headphones,Electronics,3,2500,7500
+244,2026-10-17,19,Customer 19,Notebook,Stationery,4,120,480
+245,2026-12-04,55,Customer 55,Pen Pack,Stationery,1,250,250
+246,2026-08-08,27,Customer 27,Office Chair,Furniture,4,8500,34000
+247,2026-07-24,7,Customer 7,Water Bottle,Home,4,499,1996
+248,2026-11-09,24,Customer 24,Pen Pack,Stationery,3,250,750
+249,2026-02-27,6,Customer 6,Water Bottle,Home,1,499,499
+250,2026-12-24,24,Customer 24,Pen Pack,Stationery,1,250,250
+251,2026-09-18,22,Customer 22,Laptop,Electronics,5,55000,275000
+252,2026-11-25,28,Customer 28,Pen Pack,Stationery,3,250,750
+253,2026-05-12,7,Customer 7,Desk,Furniture,5,12000,60000
+254,2026-11-16,15,Customer 15,Office Chair,Furniture,2,8500,17000
+255,2026-06-04,49,Customer 49,Notebook,Stationery,5,120,600
+256,2026-09-25,53,Customer 53,Office Chair,Furniture,4,8500,34000
+257,2026-11-27,45,Customer 45,Laptop,Electronics,5,55000,275000
+258,2026-05-23,49,Customer 49,Laptop,Electronics,2,55000,110000
+259,2026-01-06,56,Customer 56,Notebook,Stationery,3,120,360
+260,2026-03-24,41,Customer 41,Pen Pack,Stationery,1,250,250
+261,2026-04-13,27,Customer 27,Mobile Phone,Electronics,5,18000,90000
+262,2026-06-10,47,Customer 47,Notebook,Stationery,2,120,240
+263,2026-03-06,49,Customer 49,Mobile Phone,Electronics,1,18000,18000
+264,2026-05-15,43,Customer 43,Laptop,Electronics,1,55000,55000
+265,2026-08-14,18,Customer 18,Water Bottle,Home,5,499,2495
+266,2026-07-04,19,Customer 19,Mobile Phone,Electronics,3,18000,54000
+267,2026-11-10,3,Customer 3,Water Bottle,Home,5,499,2495
+268,2026-01-01,14,Customer 14,Pen Pack,Stationery,5,250,1250
+269,2026-05-10,21,Customer 21,Office Chair,Furniture,2,8500,17000
+270,2026-12-14,12,Customer 12,Laptop,Electronics,4,55000,220000
+271,2026-12-08,33,Customer 33,Pen Pack,Stationery,5,250,1250
+272,2026-07-28,48,Customer 48,Notebook,Stationery,1,120,120
+273,2026-08-03,56,Customer 56,Pen Pack,Stationery,1,250,250
+274,2026-07-23,41,Customer 41,Pen Pack,Stationery,5,250,1250
+275,2026-07-01,21,Customer 21,Desk,Furniture,1,12000,12000
+276,2026-02-14,55,Customer 55,Water Bottle,Home,3,499,1497
+277,2026-10-13,34,Customer 34,Office Chair,Furniture,4,8500,34000
+278,2026-12-11,15,Customer 15,Pen Pack,Stationery,3,250,750
+279,2026-09-21,8,Customer 8,Headphones,Electronics,1,2500,2500
+280,2026-06-24,53,Customer 53,Office Chair,Furniture,3,8500,25500
+281,2026-03-09,13,Customer 13,Office Chair,Furniture,1,8500,8500
+282,2026-03-25,41,Customer 41,Headphones,Electronics,1,2500,2500
+283,2026-10-15,44,Customer 44,Water Bottle,Home,5,499,2495
+284,2026-03-15,5,Customer 5,Notebook,Stationery,3,120,360
+285,2026-05-19,4,Customer 4,Water Bottle,Home,3,499,1497
+286,2026-08-15,3,Customer 3,Mobile Phone,Electronics,3,18000,54000
+287,2026-02-21,56,Customer 56,Notebook,Stationery,3,120,360
+288,2026-10-18,51,Customer 51,Pen Pack,Stationery,4,250,1000
+289,2026-11-07,21,Customer 21,Water Bottle,Home,5,499,2495
+290,2026-03-02,29,Customer 29,Water Bottle,Home,5,499,2495
+291,2026-09-21,12,Customer 12,Notebook,Stationery,1,120,120
+292,2026-08-17,34,Customer 34,Office Chair,Furniture,4,8500,34000
+293,2026-06-10,25,Customer 25,Headphones,Electronics,3,2500,7500
+294,2026-01-26,41,Customer 41,Notebook,Stationery,5,120,600
+295,2026-02-18,44,Customer 44,Mobile Phone,Electronics,3,18000,54000
+296,2026-12-28,43,Customer 43,Desk,Furniture,3,12000,36000
+297,2026-02-19,43,Customer 43,Headphones,Electronics,3,2500,7500
+298,2026-11-23,43,Customer 43,Notebook,Stationery,3,120,360
+299,2026-12-03,20,Customer 20,Headphones,Electronics,5,2500,12500
+300,2026-03-22,45,Customer 45,Pen Pack,Stationery,3,250,750

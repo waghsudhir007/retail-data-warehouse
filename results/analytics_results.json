@@ -1,0 +1,325 @@
+{
+  "summary": {
+    "fact_sales_rows": 300,
+    "total_revenue_inr": 9800244,
+    "dim_date_rows": 362,
+    "dim_customer_rows": 62,
+    "dim_customer_distinct_customers": 60,
+    "dim_product_rows": 8
+  },
+  "queries": {
+    "revenue_by_month": [
+      {
+        "year": 2026,
+        "month": 1,
+        "month_name": "January",
+        "orders": 21,
+        "revenue_inr": 497955
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "month_name": "February",
+        "orders": 31,
+        "revenue_inr": 876702
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "month_name": "March",
+        "orders": 19,
+        "revenue_inr": 498355
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "month_name": "April",
+        "orders": 28,
+        "revenue_inr": 1040135
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "month_name": "May",
+        "orders": 22,
+        "revenue_inr": 1044822
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "month_name": "June",
+        "orders": 17,
+        "revenue_inr": 764943
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "month_name": "July",
+        "orders": 34,
+        "revenue_inr": 894899
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "month_name": "August",
+        "orders": 25,
+        "revenue_inr": 528289
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "month_name": "September",
+        "orders": 25,
+        "revenue_inr": 1032949
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "month_name": "October",
+        "orders": 20,
+        "revenue_inr": 629295
+      },
+      {
+        "year": 2026,
+        "month": 11,
+        "month_name": "November",
+        "orders": 32,
+        "revenue_inr": 904552
+      },
+      {
+        "year": 2026,
+        "month": 12,
+        "month_name": "December",
+        "orders": 26,
+        "revenue_inr": 1087348
+      }
+    ],
+    "revenue_by_category": [
+      {
+        "category": "Electronics",
+        "orders": 97,
+        "units_sold": 299,
+        "revenue_inr": 7196500
+      },
+      {
+        "category": "Furniture",
+        "orders": 84,
+        "units_sold": 245,
+        "revenue_inr": 2499000
+      },
+      {
+        "category": "Home",
+        "orders": 39,
+        "units_sold": 116,
+        "revenue_inr": 57884
+      },
+      {
+        "category": "Stationery",
+        "orders": 80,
+        "units_sold": 254,
+        "revenue_inr": 46860
+      }
+    ],
+    "revenue_by_city_historical": [
+      {
+        "city": "Mumbai",
+        "orders": 61,
+        "revenue_inr": 2640996
+      },
+      {
+        "city": "Nashik",
+        "orders": 65,
+        "revenue_inr": 1978719
+      },
+      {
+        "city": "Nagpur",
+        "orders": 49,
+        "revenue_inr": 1960148
+      },
+      {
+        "city": "Pune",
+        "orders": 60,
+        "revenue_inr": 1816190
+      },
+      {
+        "city": "Nandurbar",
+        "orders": 65,
+        "revenue_inr": 1404191
+      }
+    ],
+    "revenue_by_city_current": [
+      {
+        "city": "Mumbai",
+        "orders": 61,
+        "revenue_inr": 2640996
+      },
+      {
+        "city": "Pune",
+        "orders": 65,
+        "revenue_inr": 2157050
+      },
+      {
+        "city": "Nagpur",
+        "orders": 52,
+        "revenue_inr": 2025788
+      },
+      {
+        "city": "Nashik",
+        "orders": 57,
+        "revenue_inr": 1572219
+      },
+      {
+        "city": "Nandurbar",
+        "orders": 65,
+        "revenue_inr": 1404191
+      }
+    ],
+    "top_products": [
+      {
+        "product_name": "Laptop",
+        "category": "Electronics",
+        "orders": 26,
+        "units_sold": 88,
+        "revenue_inr": 4840000
+      },
+      {
+        "product_name": "Mobile Phone",
+        "category": "Electronics",
+        "orders": 40,
+        "units_sold": 118,
+        "revenue_inr": 2124000
+      },
+      {
+        "product_name": "Desk",
+        "category": "Furniture",
+        "orders": 38,
+        "units_sold": 119,
+        "revenue_inr": 1428000
+      },
+      {
+        "product_name": "Office Chair",
+        "category": "Furniture",
+        "orders": 46,
+        "units_sold": 126,
+        "revenue_inr": 1071000
+      },
+      {
+        "product_name": "Headphones",
+        "category": "Electronics",
+        "orders": 31,
+        "units_sold": 93,
+        "revenue_inr": 232500
+      }
+    ],
+    "repeat_customers": [
+      {
+        "customer_id": 43,
+        "customer_name": "Customer 43",
+        "current_city": "Nagpur",
+        "orders": 13,
+        "revenue_inr": 633600
+      },
+      {
+        "customer_id": 16,
+        "customer_name": "Customer 16",
+        "current_city": "Pune",
+        "orders": 11,
+        "revenue_inr": 408455
+      },
+      {
+        "customer_id": 41,
+        "customer_name": "Customer 41",
+        "current_city": "Nashik",
+        "orders": 11,
+        "revenue_inr": 179592
+      },
+      {
+        "customer_id": 35,
+        "customer_name": "Customer 35",
+        "current_city": "Mumbai",
+        "orders": 9,
+        "revenue_inr": 370250
+      },
+      {
+        "customer_id": 30,
+        "customer_name": "Customer 30",
+        "current_city": "Nandurbar",
+        "orders": 8,
+        "revenue_inr": 419097
+      },
+      {
+        "customer_id": 10,
+        "customer_name": "Customer 10",
+        "current_city": "Nagpur",
+        "orders": 8,
+        "revenue_inr": 203867
+      },
+      {
+        "customer_id": 15,
+        "customer_name": "Customer 15",
+        "current_city": "Pune",
+        "orders": 8,
+        "revenue_inr": 108246
+      },
+      {
+        "customer_id": 49,
+        "customer_name": "Customer 49",
+        "current_city": "Mumbai",
+        "orders": 7,
+        "revenue_inr": 613100
+      },
+      {
+        "customer_id": 22,
+        "customer_name": "Customer 22",
+        "current_city": "Pune",
+        "orders": 7,
+        "revenue_inr": 406480
+      },
+      {
+        "customer_id": 2,
+        "customer_name": "Customer 2",
+        "current_city": "Pune",
+        "orders": 7,
+        "revenue_inr": 403110
+      }
+    ],
+    "customer_history_examples": [
+      {
+        "customer_key": 16,
+        "customer_id": 16,
+        "customer_name": "Customer 16",
+        "city": "Nagpur",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-06-30",
+        "is_current": 0
+      },
+      {
+        "customer_key": 17,
+        "customer_id": 16,
+        "customer_name": "Customer 16",
+        "city": "Pune",
+        "effective_from": "2026-07-01",
+        "effective_to": "9999-12-31",
+        "is_current": 1
+      },
+      {
+        "customer_key": 44,
+        "customer_id": 43,
+        "customer_name": "Customer 43",
+        "city": "Nashik",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-08-31",
+        "is_current": 0
+      },
+      {
+        "customer_key": 45,
+        "customer_id": 43,
+        "customer_name": "Customer 43",
+        "city": "Nagpur",
+        "effective_from": "2026-09-01",
+        "effective_to": "9999-12-31",
+        "is_current": 1
+      }
+    ]
+  }
+}
